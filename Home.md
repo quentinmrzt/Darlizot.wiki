@@ -1,6 +1,9 @@
 # Welcome to the Darlizot wiki!
 
+
+
 **Aide pour les commandes:**
+* Pour cloner le fichier (à faire une fois): `git clone http://github.com/symfony/symfony.git`
 * Pour voir les fichiers modifiés en rouge: `git status`
 * Il existe 3 manières de commiter:
 
