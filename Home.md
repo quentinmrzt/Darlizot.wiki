@@ -11,7 +11,6 @@
 * Vérifier avant l'envoie sur le serveur: `git log -p`
 * Envoyer sur le serveur: `git push`
 
-1. 
 
 
 
